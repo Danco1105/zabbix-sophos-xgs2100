@@ -1,0 +1,1 @@
+# zabbix-sophos-xgs2100
