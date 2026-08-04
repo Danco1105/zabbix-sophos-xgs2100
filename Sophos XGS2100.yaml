@@ -1,0 +1,686 @@
+zabbix_export:
+  version: '7.4'
+  template_groups:
+    - uuid: 1e24613533f947bcb559d8a265c978bf
+      name: UTM
+  templates:
+    - uuid: 2e0028c5ff4c4bb594bc421f9d62b710
+      template: XGS2100
+      name: XGS2100
+      description: 'Kompletan Zabbix šablon za Sophos XGS2100: resursi, servisi i licence.'
+      groups:
+        - name: UTM
+      items:
+        - uuid: 725b132a90594bd192e86cb7326bffcc
+          name: Port1LAN_IN
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.19
+          key: Port1LAN_IN
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: e149b4bdb3da41e48b4b80c2d6c8f6a6
+          name: Port1LAN_OUT
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.19
+          key: Port1LAN_OUT
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: aa8a9341e20d492388941033aa30005a
+          name: Port2.1200-IN
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.36
+          key: Port2.1200-IN
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 3491850b2d4c4d45bbd26045f7a08c5f
+          name: Port2.1200-OUT
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.36
+          key: Port2.1200-OUT
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 3dc6375d324f4a6eb5bbc98a122055ba
+          name: Port2LAN_IN
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.20
+          key: Port2LAN_IN
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 8d212fae4d794c098cf2613b0e00d3bc
+          name: Port2LAN_OUT
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.20
+          key: Port2LAN_OUT
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 915250f231b14c1ea8b78bd2368959ca
+          name: Port5LAN_IN
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.23
+          key: Port5LAN_IN
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 32673a3cf76c410a9bb4423b03da8b12
+          name: Port5LAN_OUT
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.23
+          key: Port5LAN_OUT
+          units: BPS
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: ba39514b14d949dfb7b925e83cb33f71
+          name: PortA1_IN
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.17
+          key: PortA1_IN
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: dac735eb45d24a6d819cc760ee553658
+          name: PortA1_OUT
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.17
+          key: PortA1_OUT
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 7295616007854447b80687918d1c935f
+          name: PortA2-IN
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.16
+          key: PortA2-IN
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: c8f6edc3eb52407fadfd8d56bfe1b011
+          name: PortA2-out
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.17
+          key: PortA2-out
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 4a1c6c341cd24aba9648b4217a2f35f8
+          name: 'PortA3 (indeks 15) IN'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.15
+          key: PortA3_IN
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 63533453ea9b458f82c493e1000967b0
+          name: 'PortA3 (indeks 15) Out'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.15
+          key: PortA3_OUT
+          units: Bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 01610b73845a47189b6f6e60606748b5
+          name: PortF1_in
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.6.27
+          key: PortF1_in
+          units: bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: 3dea389a9a5c4b6dab5929eb2ef9b8af
+          name: PortF1_Out
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.31.1.1.1.10.27
+          key: PortF1_Out
+          units: bps
+          preprocessing:
+            - type: CHANGE_PER_SECOND
+        - uuid: b10006c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos: CPU Temperature'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.9.2.0
+          key: sophos.cpu.temp
+          delay: 2m
+          units: °C
+          preprocessing:
+            - type: MULTIPLIER
+              parameters:
+                - '0.1'
+        - uuid: b10003c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos: CPU Usage Percent'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.2.6.0
+          key: sophos.cpu.util
+          units: '%'
+        - uuid: b10002c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos: Device Model'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.1.2.0
+          key: sophos.device.type
+          delay: 1h
+          value_type: CHAR
+        - uuid: b10005c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos: Disk Usage Percent'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.2.4.2.0
+          key: sophos.disk.util
+          delay: 5m
+          units: '%'
+        - uuid: b10001c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos: Firmware Version'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.1.3.0
+          key: sophos.fw.version
+          delay: 1h
+          value_type: CHAR
+        - uuid: b30002c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Base Firewall Expiry'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.1.2.0
+          key: sophos.lic.base.expiry
+          delay: 1h
+          value_type: CHAR
+        - uuid: b30001c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Base Firewall Status'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.1.1.0
+          key: sophos.lic.base.status
+          delay: 1h
+        - uuid: b30008c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Mail Protection Expiry'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.4.2.0
+          key: sophos.lic.mail.expiry
+          delay: 1h
+          value_type: CHAR
+        - uuid: b30007c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Mail Protection Status'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.4.1.0
+          key: sophos.lic.mail.status
+          delay: 1h
+        - uuid: b30004c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Network Protection Expiry'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.2.2.0
+          key: sophos.lic.network.expiry
+          delay: 1h
+          value_type: CHAR
+        - uuid: b30003c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Network Protection Status'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.2.1.0
+          key: sophos.lic.network.status
+          delay: 1h
+        - uuid: b30006c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Web Protection Expiry'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.3.2.0
+          key: sophos.lic.web.expiry
+          delay: 1h
+          value_type: CHAR
+        - uuid: b30005c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos License: Web Protection Status'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.5.3.1.0
+          key: sophos.lic.web.status
+          delay: 1h
+        - uuid: b10004c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos: Memory Usage Percent'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.2.5.2.0
+          key: sophos.memory.util
+          units: '%'
+        - uuid: 5ac84ca558874030b1f5fa369fa3ca43
+          name: 'Sophos: Serial Number'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.1.4.0
+          key: sophos.serial.number
+          value_type: CHAR
+        - uuid: b20003c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: AntiVirus (AV)'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.6.0
+          key: sophos.service.av
+          delay: 5m
+        - uuid: b20005c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: DNS'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.8.0
+          key: sophos.service.dns
+          delay: 5m
+        - uuid: b20006c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: HTTP Proxy'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.5.0
+          key: sophos.service.http
+          delay: 5m
+        - uuid: b20004c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: IPS'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.10.0
+          key: sophos.service.ips
+          delay: 5m
+        - uuid: b20002c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: IPSec VPN'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.15.0
+          key: sophos.service.ipsec
+          delay: 5m
+        - uuid: b20007c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: NTP'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.12.0
+          key: sophos.service.ntp
+          delay: 5m
+        - uuid: b20008c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: SSHd'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.20.0
+          key: sophos.service.sshd
+          delay: 5m
+        - uuid: b20001c5ff4c4bb594bc421f9d62b710
+          name: 'Sophos Service: SSL VPN'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.4.1.2604.5.1.3.14.0
+          key: sophos.service.sslvpn
+          delay: 5m
+        - uuid: a49a64ff2c9a4b598b0c301e6988c7d3
+          name: 'Sophos: Uptime'
+          type: SNMP_AGENT
+          snmp_oid: 1.3.6.1.2.1.1.3.0
+          key: system.uptime
+          units: uptime
+          preprocessing:
+            - type: MULTIPLIER
+              parameters:
+                - '0.01'
+      dashboards:
+        - uuid: 07304f54b24c4b82958138ec6cca2973
+          name: 'Network Inforamtion'
+          display_period: '10'
+          pages:
+            - widgets:
+                - type: svggraph
+                  name: 'Telekom WAN'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: Port2.1200-IN
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: Port2.1200-OUT
+                    - type: STRING
+                      name: reference
+                      value: LSARQ
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: svggraph
+                  name: 'PortA2 - UnifiWAN'
+                  'y': '3'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: PortA2-IN
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: PortA2-out
+                    - type: STRING
+                      name: reference
+                      value: AQCYF
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: svggraph
+                  name: 'PortF1 - Video Nadzor'
+                  'y': '6'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: PortF1_in
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: PortF1_Out
+                    - type: STRING
+                      name: reference
+                      value: MVNCQ
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: svggraph
+                  name: 'Yettel WAN'
+                  x: '24'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: PortA1_IN
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: PortA2-out
+                    - type: STRING
+                      name: reference
+                      value: JQSZT
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: svggraph
+                  name: 'PortA3 - VOIP'
+                  x: '24'
+                  'y': '3'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: 'PortA3 (indeks 15) IN'
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: 'PortA3 (indeks 15) Out'
+                    - type: STRING
+                      name: reference
+                      value: HBOKI
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: svggraph
+                  name: 'Port1 - Business LAN'
+                  x: '48'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: Port1LAN_IN
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: Port1LAN_OUT
+                    - type: STRING
+                      name: reference
+                      value: PFPZB
+                    - type: INTEGER
+                      name: rf_rate
+                      value: '10'
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: svggraph
+                  name: 'Port5 - Obezbedjenje'
+                  x: '48'
+                  'y': '3'
+                  width: '24'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: Port5LAN_IN
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: Port5LAN_OUT
+                    - type: STRING
+                      name: reference
+                      value: ZJGJZ
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+        - uuid: 77917cd8e1fa4241a58d04492300fe85
+          name: 'System Information'
+          pages:
+            - widgets:
+                - type: item
+                  width: '37'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.device.type
+                - type: item
+                  'y': '3'
+                  width: '14'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.lic.base.expiry
+                - type: svggraph
+                  name: 'CPU&Ram'
+                  'y': '6'
+                  width: '30'
+                  height: '5'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: 'Sophos: CPU Usage Percent'
+                    - type: INTEGER
+                      name: ds.0.type
+                      value: '3'
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '11'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: 'Sophos: Memory Usage Percent'
+                    - type: STRING
+                      name: reference
+                      value: QGDHM
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: item
+                  'y': '11'
+                  width: '30'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.cpu.temp
+                - type: item
+                  name: SerialNumber
+                  'y': '14'
+                  width: '35'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.serial.number
+                - type: item
+                  x: '14'
+                  'y': '3'
+                  width: '13'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.lic.mail.expiry
+                - type: item
+                  x: '27'
+                  'y': '3'
+                  width: '14'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.lic.network.expiry
+                - type: svggraph
+                  x: '30'
+                  'y': '6'
+                  width: '23'
+                  height: '5'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: 'Sophos Service: SSL VPN'
+                    - type: STRING
+                      name: reference
+                      value: LFFIC
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
+                - type: item
+                  x: '30'
+                  'y': '11'
+                  width: '12'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.service.ntp
+                - type: item
+                  name: 'System Uptime'
+                  x: '35'
+                  'y': '14'
+                  width: '36'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: system.uptime
+                - type: hostcard
+                  x: '37'
+                  width: '35'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: sections.0
+                      value: '0'
+                    - type: INTEGER
+                      name: sections.1
+                      value: '1'
+                    - type: INTEGER
+                      name: sections.2
+                      value: '4'
+                - type: item
+                  x: '41'
+                  'y': '3'
+                  width: '12'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.lic.web.expiry
+                - type: item
+                  x: '42'
+                  'y': '11'
+                  width: '30'
+                  height: '3'
+                  fields:
+                    - type: ITEM
+                      name: itemid.0
+                      value:
+                        host: XGS2100
+                        key: sophos.fw.version
+                - type: piechart
+                  name: 'IPS&AV'
+                  x: '53'
+                  'y': '3'
+                  width: '19'
+                  height: '3'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: 'Sophos Service: IPS'
+                    - type: INTEGER
+                      name: ds.1.color_palette
+                      value: '10'
+                    - type: STRING
+                      name: ds.1.items.0
+                      value: 'Sophos Service: AntiVirus (AV)'
+                - type: svggraph
+                  x: '53'
+                  'y': '6'
+                  width: '19'
+                  height: '5'
+                  fields:
+                    - type: INTEGER
+                      name: ds.0.color_palette
+                      value: '0'
+                    - type: STRING
+                      name: ds.0.items.0
+                      value: 'Sophos Service: HTTP Proxy'
+                    - type: STRING
+                      name: reference
+                      value: YGHMA
+                    - type: INTEGER
+                      name: righty
+                      value: '0'
