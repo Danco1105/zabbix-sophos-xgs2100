@@ -16,7 +16,7 @@ Iskorišćenje radne memorije (Memory Usage Percent) i diska (Disk Usage Percent
 
 Uptime uređaja i serijski broj.
 
-Status i isteci licenci:
+Status o isteku licenci:
 
 Praćenje statusa i datuma isteka za: Base Firewall, Network Protection, Web Protection i Mail Protection.
 
@@ -35,3 +35,5 @@ U vašem Zabbix interfejsu idite na Data collection -> Templates.
 Kliknite na Import u gornjem desnom uglu, izaberite fajl i potvrdite uvoz.
 
 Povežite uvezeni šablon XGS2100 na vaš Sophos host uređaj koji je podešen za SNMP praćenje.
+
+Srećno,ako imate sugestije slobodno ih pišite.
